@@ -1,0 +1,10 @@
+.git
+.vscode
+__pycache__
+**/__pycache__
+*.pyc
+.venv
+venv
+.env
+data
+downloads

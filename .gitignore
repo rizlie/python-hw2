@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+Untitled*.ipynb
+__pycache__/
+*.pyc
+.venv/
+.env
+task_C_check.zip
+task_C/data/
+task_C/downloads/
